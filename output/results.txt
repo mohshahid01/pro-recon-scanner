@@ -1,0 +1,11 @@
+80/tcp OPEN | HTTP Service | HTTP/1.1 500 Internal Server Error
+Date: Sun, 26 Apr 2026 04:27:16 GMT
+Server: Apache
+Set-Cookie: BISCUIT=blnlun97oa0q41nqqsjkjg1km3; expires=Wed, 27-May-2026 18:13:57 GMT; path=/; HttpOnly
+X-Frame-Options: SAMEORIGIN
+Vary: Host
+Content-Length: 1919
+X-Content-Type-Options: nosniff
+Connection: close
+Content-Type: text/html; charset=UTF-8
+443/tcp OPEN | HTTPS/TLS Service | Unknown

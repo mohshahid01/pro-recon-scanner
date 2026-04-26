@@ -1,0 +1,17 @@
+{
+  "target": "www.itm.com",
+  "ip": "104.239.197.129",
+  "timestamp": "2026-04-26T04:27:20.310973",
+  "results": [
+    {
+      "port": 80,
+      "service": "HTTP Service",
+      "banner": "HTTP/1.1 500 Internal Server Error\r\nDate: Sun, 26 Apr 2026 04:27:16 GMT\r\nServer: Apache\r\nSet-Cookie: BISCUIT=blnlun97oa0q41nqqsjkjg1km3; expires=Wed, 27-May-2026 18:13:57 GMT; path=/; HttpOnly\r\nX-Frame-Options: SAMEORIGIN\r\nVary: Host\r\nContent-Length: 1919\r\nX-Content-Type-Options: nosniff\r\nConnection: close\r\nContent-Type: text/html; charset=UTF-8"
+    },
+    {
+      "port": 443,
+      "service": "HTTPS/TLS Service",
+      "banner": "Unknown"
+    }
+  ]
+}

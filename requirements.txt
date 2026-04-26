@@ -1,0 +1,13 @@
+# Networking & HTTP
+requests==2.31.0
+dnspython==2.4.2
+
+# Concurrency / performance
+aiohttp==3.9.3
+asyncio==3.4.3
+
+# CLI formatting (optional but useful)
+colorama==0.4.6
+
+# JSON handling (built-in but included for clarity in some setups)
+simplejson==3.19.2
